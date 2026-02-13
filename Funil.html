@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Aplicação N.E.R.V.O™</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aplicação oficial para o método N.E.R.V.O™. Processo seletivo para líderes, executivos e tomadores de decisão sob pressão contínua." />
+
+  <!-- Fonte -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="aplicacao">
+  <div class="container-narrow">
+
+    <!-- CABEÇALHO -->
+    <header style="margin-bottom: 3rem;">
+      <h1>N.E.R.V.O™</h1>
+      <p>
+        Processo de aplicação para o método de regulação mental voltado a
+        <strong>decisores sob alta pressão estratégica</strong>.
+      </p>
+    </header>
+
+    <!-- FORMULÁRIO -->
+    <form id="qualificationForm">
+
+      <!-- QUESTÃO 1 -->
+      <div class="question-container active" data-question="1">
+        <h2>Sua rotina exige decisões críticas com impacto financeiro ou humano?</h2>
+        <div class="options-grid">
+          <div class="option-card" data-value="sim" data-score="15">
+            Sim, diariamente
+          </div>
+          <div class="option-card" data-value="asvezes" data-score="8">
+            Algumas vezes por semana
+          </div>
+          <div class="option-card" data-value="nao" data-score="0">
+            Raramente
+          </div>
+        </div>
+      </div>
+
+      <!-- QUESTÃO 2 -->
+      <div class="question-container" data-question="2">
+        <h2>Sua mente permanece ativa mesmo fora do horário de trabalho?</h2>
+        <div class="options-grid">
+          <div class="option-card" data-score="15">Quase sempre</div>
+          <div class="option-card" data-score="8">Às vezes</div>
+          <div class="option-card" data-score="0">Não</div>
+        </div>
+      </div>
+
+      <!-- QUESTÃO 3 -->
+      <div class="question-container" data-question="3">
+        <h2>Você sente tensão física constante (mandíbula, ombros, respiração)?</h2>
+        <div class="options-grid">
+          <div class="option-card" data-score="15">Sim</div>
+          <div class="option-card" data-score="8">Ocasionalmente</div>
+          <div class="option-card" data-score="0">Não</div>
+        </div>
+      </div>
+
+      <!-- QUESTÃO 4 -->
+      <div class="question-container" data-question="4">
+        <h2>Você já tentou meditação, terapia ou técnicas mentais sem consistência?</h2>
+        <div class="options-grid">
+          <div class="option-card" data-score="15">Sim, várias</div>
+          <div class="option-card" data-score="8">Algumas</div>
+          <div class="option-card" data-score="0">Não</div>
+        </div>
+      </div>
+
+      <!-- QUESTÃO 5 -->
+      <div class="question-container" data-question="5">
+        <h2>Seu corpo acompanha o ritmo que sua mente exige?</h2>
+        <div class="options-grid">
+          <div class="option-card" data-score="15">Não acompanha</div>
+          <div class="option-card" data-score="8">Às vezes</div>
+          <div class="option-card" data-score="0">Sim</div>
+        </div>
+      </div>
+
+      <!-- QUESTÃO 6 -->
+      <div class="question-container" data-question="6">
+        <h2>Você sente que vive em estado de alerta constante?</h2>
+        <div class="options-grid">
+          <div class="option-card" data-score="15">Sim</div>
+          <div class="option-card" data-score="8">Em alguns períodos</div>
+          <div class="option-card" data-score="0">Não</div>
+        </div>
+      </div>
+
+      <!-- QUESTÃO 7 -->
+      <div class="question-container" data-question="7">
+        <h2>Você busca performance sem perder clareza mental?</h2>
+        <div class="options-grid">
+          <div class="option-card" data-score="15">Sim</div>
+          <div class="option-card" data-score="8">Talvez</div>
+          <div class="option-card" data-score="0">Não é prioridade</div>
+        </div>
+      </div>
+
+      <!-- QUESTÃO 8 -->
+      <div class="question-container" data-question="8">
+        <h2>Você está disposto(a) a aplicar métodos práticos no dia a dia?</h2>
+        <div class="options-grid">
+          <div class="option-card" data-score="15">Sim</div>
+          <div class="option-card" data-score="8">Depende</div>
+          <div class="option-card" data-score="0">Não</div>
+        </div>
+      </div>
+
+      <!-- QUESTÃO 9 -->
+      <div class="question-container" data-question="9">
+        <h2>Você se vê como um tomador de decisão estratégico?</h2>
+        <div class="options-grid">
+          <div class="option-card" data-score="15">Sim</div>
+          <div class="option-card" data-score="8">Em parte</div>
+          <div class="option-card" data-score="0">Não</div>
+        </div>
+      </div>
+
+      <!-- QUESTÃO 10 – DADOS -->
+      <div class="question-container" data-question="10">
+        <h2>Finalize sua aplicação</h2>
+
+        <input type="text" id="nome" placeholder="Nome completo" required />
+        <input type="email" id="email" placeholder="Email principal" required />
+        <input type="tel" id="telefone" placeholder="WhatsApp com DDD" required />
+        <input type="text" id="empresa" placeholder="Empresa (opcional)" />
+      </div>
+
+      <!-- NAVEGAÇÃO -->
+      <div class="form-navigation">
+        <button type="button" id="prevBtn">Voltar</button>
+        <button type="button" id="nextBtn">Avançar</button>
+        <button type="submit" id="submitBtn">Finalizar Aplicação</button>
+      </div>
+
+      <!-- PROGRESSO -->
+      <div class="progress">
+        <div id="progressBar"></div>
+        <span id="progressText">Questão 1 de 10</span>
+      </div>
+
+    </form>
+
+    <!-- RESULTADO -->
+    <div id="resultArea"></div>
+
+    <!-- PAGAMENTO -->
+    <section id="paymentSection">
+      <h2>Finalizar Inscrição</h2>
+      <p>Escolha a forma de pagamento para garantir sua vaga.</p>
+
+      <div class="payment-options">
+        <a id="pixLink" class="payment-btn pix" target="_blank">
+          Pagar com PIX
+        </a>
+
+        <a id="cardLink" class="payment-btn card" target="_blank">
+          Pagar com Cartão
+        </a>
+      </div>
+    </section>
+
+  </div>
+</section>
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+body {
+  font-family: Inter, sans-serif;
+  background: #0b0b0b;
+  color: #fff;
+  margin: 0;
+}
+
+.container-narrow {
+  max-width: 720px;
+  margin: auto;
+  padding: 3rem 1.5rem;
+}
+
+.question-container {
+  display: none;
+}
+
+.question-container.active {
+  display: block;
+}
+
+.option-card {
+  background: #161616;
+  padding: 1.2rem;
+  margin: 0.8rem 0;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid #222;
+}
+
+.option-card.selected {
+  border-color: #7c5cff;
+}
+
+.form-navigation {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+button {
+  padding: 1rem;
+  background: #7c5cff;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+button[disabled] {
+  opacity: 0.4;
+}
+
+.progress {
+  margin-top: 2rem;
+}
+
+#progressBar {
+  height: 4px;
+  background: #7c5cff;
+  width: 0%;
+}
+
+#resultArea {
+  margin-top: 3rem;
+}
+
+.result-box {
+  background: #121212;
+  padding: 2rem;
+  border-radius: 10px;
+  animation: fadeIn 0.6s ease;
+}
+
+#paymentSection {
+  display: none;
+  margin-top: 3rem;
+}
+
+.payment-options {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.payment-btn {
+  padding: 1.2rem;
+  text-align: center;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
+
+.payment-btn.pix {
+  background: #00c853;
+}
+
+.payment-btn.card {
+  background: #2962ff;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
